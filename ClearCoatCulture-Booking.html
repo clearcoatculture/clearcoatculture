@@ -1,0 +1,2973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearCoat Culture – Mobile Auto Detailing in Crestview, FL</title>
+
+  <!-- SEO -->
+  <meta name="description" content="ClearCoat Culture is Crestview Florida's premier mobile auto detailing service. We come to you — express wash, interior detail, full detail & more. Book online today." />
+  <meta name="keywords" content="mobile detailing Crestview FL, car detailing Crestview Florida, auto detailing near me, mobile car wash Crestview, ClearCoat Culture, interior detail, full detail, ceramic sealant" />
+  <meta name="author" content="ClearCoat Culture" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://clearcoatculture.store" />
+
+  <!-- Open Graph (shows preview when shared on social media) -->
+  <meta property="og:title" content="ClearCoat Culture – Mobile Auto Detailing in Crestview, FL" />
+  <meta property="og:description" content="Professional mobile detailing delivered to your driveway. Express wash, interior & full detail. Serving Crestview, FL and surrounding areas." />
+  <meta property="og:image" content="https://clearcoatculture.store/CLear.COAT.Culture.png" />
+  <meta property="og:url" content="https://clearcoatculture.store" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter/X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ClearCoat Culture – Mobile Auto Detailing in Crestview, FL" />
+  <meta name="twitter:description" content="We come to you. Book your detail online today." />
+  <meta name="twitter:image" content="https://clearcoatculture.store/CLear.COAT.Culture.png" />
+
+  <!-- Local business schema (helps Google show you in local searches) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoWash",
+    "name": "ClearCoat Culture",
+    "description": "Mobile auto detailing service serving Crestview, FL and surrounding areas.",
+    "url": "https://clearcoatculture.store",
+    "logo": "https://clearcoatculture.store/CLear.COAT.Culture.png",
+    "image": "https://clearcoatculture.store/CLear.COAT.Culture.png",
+    "telephone": "",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Crestview",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Crestview, Florida"
+    },
+    "priceRange": "$$",
+    "openingHours": "Mo-Su 08:00-18:00"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Satisfy&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black:  #050505;
+      --dark:   #0d0d0d;
+      --card:   #141414;
+      --card2:  #181818;
+      --border: #252525;
+      --gold:   #c9a84c;
+      --gold-l: #e8c96a;
+      --white:  #f0f0f0;
+      --muted:  #777;
+      --green:  #2ecc71;
+      --red:    #e74c3c;
+      --blue:   #3498db;
+      --orange: #e67e22;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      min-height: 100vh;
+    }
+
+    /* ── NOISE TEXTURE OVERLAY ───────────────────────── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.5;
+    }
+
+    /* ── NAV ─────────────────────────────────────────── */
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 32px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(5,5,5,0.96);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .logo-main {
+      font-family: 'Satisfy', cursive;
+      font-size: 1.25rem;
+      color: var(--white);
+      letter-spacing: 0.01em;
+    }
+
+    .logo-sub {
+      font-size: 0.6rem;
+      letter-spacing: 0.22em;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .nav-btns { display: flex; gap: 10px; }
+
+    .btn {
+      padding: 9px 20px;
+      border-radius: 5px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+      letter-spacing: 0.04em;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover { border-color: var(--white); color: var(--white); }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--black);
+      font-weight: 700;
+    }
+    .btn-white:hover { background: #ddd; }
+
+    .btn-sm { padding: 6px 14px; font-size: 0.78rem; }
+
+    /* ── VIEWS ───────────────────────────────────────── */
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* ── HERO ────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      text-align: center;
+      padding: 56px 20px 48px;
+      overflow: hidden;
+    }
+
+    /* hibiscus bg decoration */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 0%, rgba(255,255,255,0.04) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-logo {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      margin: 0 auto 22px;
+      display: block;
+      box-shadow: 0 0 30px rgba(255,255,255,0.04);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.8rem, 7vw, 4.8rem);
+      letter-spacing: 0.05em;
+      line-height: 0.95;
+      margin-bottom: 16px;
+      color: var(--white);
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: transparent;
+      -webkit-text-stroke: 1px var(--white);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      max-width: 380px;
+      margin: 0 auto 28px;
+      line-height: 1.7;
+    }
+
+    /* lightning divider */
+    .lightning-div {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      max-width: 300px;
+      margin: 0 auto 28px;
+    }
+
+    .lightning-div::before, .lightning-div::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border));
+    }
+
+    .lightning-div::after {
+      background: linear-gradient(90deg, var(--border), transparent);
+    }
+
+    .lightning-icon {
+      font-size: 1rem;
+      color: var(--muted);
+      cursor: pointer;
+      position: relative;
+      display: inline-block;
+      transition: color 0.3s;
+      user-select: none;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+    .lightning-icon:hover { color: var(--gold); }
+
+    /* ── VAN ANIMATION ───────────────────────────────── */
+    .van-stage {
+      position: relative;
+      display: inline-block;
+    }
+
+    .bolt-char {
+      display: inline-block;
+      transition: filter 0.3s, opacity 0.3s;
+    }
+
+    .bolt-char.dirty img {
+      opacity: 0.2;
+      filter: invert(1) brightness(0.4);
+    }
+
+    .bolt-char.clean img {
+      opacity: 0.85;
+      animation: catSpark 0.5s ease;
+    }
+
+    @keyframes catSpark {
+      0%   { transform: scale(1);    filter: invert(1); }
+      40%  { transform: scale(1.25); filter: invert(1) drop-shadow(0 0 8px var(--gold)) brightness(1.5); }
+      100% { transform: scale(1);    filter: invert(1) drop-shadow(0 0 3px rgba(201,168,76,0.3)); }
+    }
+
+    .van-wrap {
+      position: absolute;
+      bottom: calc(100% + 2px);
+      left: -10px;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .van-anim {
+      display: flex;
+      align-items: flex-end;
+      gap: 0;
+      font-size: 1.3rem;
+      line-height: 1;
+      transform: translateX(-60px);
+      opacity: 0;
+    }
+
+    .van-anim.go {
+      animation: vanDrive 1.8s cubic-bezier(0.4,0,0.2,1) forwards;
+    }
+
+    @keyframes vanDrive {
+      0%   { transform: translateX(-60px); opacity: 0; }
+      10%  { opacity: 1; }
+      45%  { transform: translateX(2px); }
+      55%  { transform: translateX(2px); }
+      90%  { transform: translateX(80px); opacity: 1; }
+      100% { transform: translateX(90px); opacity: 0; }
+    }
+
+    .soap-burst {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.85rem;
+      pointer-events: none;
+      opacity: 0;
+      transition: none;
+    }
+
+    .soap-burst.pop {
+      animation: soapPop 0.6s ease forwards;
+    }
+
+    @keyframes soapPop {
+      0%   { opacity: 0; transform: translateX(-50%) scale(0.5) translateY(0); }
+      40%  { opacity: 1; transform: translateX(-50%) scale(1.2) translateY(-6px); }
+      100% { opacity: 0; transform: translateX(-50%) scale(0.8) translateY(-14px); }
+    }
+
+    /* ── SERVICES ────────────────────────────────────── */
+    .services-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 48px;
+    }
+
+    .section-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      color: #555;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 48px;
+    }
+
+    .service-card {
+      background: var(--card);
+      padding: 20px;
+      cursor: pointer;
+      transition: background 0.2s;
+      position: relative;
+    }
+
+    .service-card:hover, .service-card.selected {
+      background: #1c1c1c;
+    }
+
+    .service-card.selected::after {
+      content: '✓';
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--white);
+      color: var(--black);
+      font-size: 0.75rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 22px;
+      text-align: center;
+    }
+
+    .service-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.25rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+
+    .service-price {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .service-card.selected .service-price { color: var(--white); }
+
+    .service-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.55; }
+
+    .sale-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: #000;
+      font-size: 0.55rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2px 6px;
+      border-radius: 3px;
+      margin-left: 8px;
+      vertical-align: middle;
+      font-family: 'Inter', sans-serif;
+    }
+    .orig-price {
+      text-decoration: line-through;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-right: 4px;
+    }
+    .size-breakdown {
+      margin-top: 10px;
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+    }
+    .size-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.7rem;
+      color: var(--muted);
+      padding: 3px 0;
+    }
+    .size-row span:last-child { color: var(--white); font-weight: 500; }
+    .service-card.selected .size-row span:last-child { color: var(--white); }
+    .size-row-head {
+      font-size: 0.65rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #555;
+      padding-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* ── ADD-ONS ─────────────────────────────────────── */
+    .addons-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 48px;
+    }
+
+    .addons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .addon-card {
+      background: var(--card);
+      padding: 16px 18px;
+      cursor: pointer;
+      transition: background 0.2s;
+      position: relative;
+    }
+
+    .addon-card:hover { background: #1c1c1c; }
+
+    .addon-card.selected {
+      background: #1a1a1a;
+      border-left: 2px solid var(--gold);
+    }
+
+    .addon-card.selected::after {
+      content: '✓';
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #000;
+      font-size: 0.7rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 20px;
+      text-align: center;
+    }
+
+    .addon-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.05rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+
+    .addon-price {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .addon-desc { font-size: 0.73rem; color: var(--muted); line-height: 1.5; }
+
+    /* ── FORM ────────────────────────────────────────── */
+    .booking-wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 0 20px 64px;
+    }
+
+    .form-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 32px;
+    }
+
+    .form-card h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 4px;
+    }
+
+    .form-card .sub {
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-bottom: 22px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group { margin-bottom: 16px; }
+
+    label {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 7px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--black);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--white);
+      padding: 11px 14px;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.15s;
+      font-family: 'Inter', sans-serif;
+    }
+
+    input:focus, select:focus, textarea:focus { border-color: #555; }
+    select option { background: var(--dark); }
+    textarea { resize: vertical; min-height: 80px; }
+
+    .divider { border: none; border-top: 1px solid var(--border); margin: 22px 0; }
+
+    .order-summary {
+      background: var(--black);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 18px;
+      position: relative;
+      overflow: visible;
+    }
+
+    /* ── WATER DROPS ──────────────────────────────────── */
+    .water-drop {
+      position: absolute;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      background: linear-gradient(135deg, rgba(74,134,200,0.9), rgba(120,180,240,0.6));
+      pointer-events: none;
+      animation: dropFall var(--dur, 0.8s) cubic-bezier(0.23,1,0.32,1) var(--delay, 0s) forwards;
+      z-index: 50;
+    }
+
+    @keyframes dropFall {
+      0%   { transform: translateY(-30px) scale(1);   opacity: 1; }
+      70%  { transform: translateY(0px)   scale(1);   opacity: 1; }
+      80%  { transform: translateY(2px)   scale(1.3, 0.6); opacity: 0.9; }
+      100% { transform: translateY(0px)   scale(2, 0.1);   opacity: 0; }
+    }
+
+    .water-ripple {
+      position: absolute;
+      border-radius: 50%;
+      border: 1.5px solid rgba(74,134,200,0.5);
+      pointer-events: none;
+      animation: rippleOut var(--dur, 0.6s) ease-out var(--delay, 0s) forwards;
+      z-index: 49;
+    }
+
+    @keyframes rippleOut {
+      0%   { transform: scale(0.3); opacity: 0.8; }
+      100% { transform: scale(3);   opacity: 0; }
+    }
+
+    .order-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      margin-bottom: 8px;
+      color: var(--muted);
+    }
+
+    .order-row.total {
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.95rem;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      margin-top: 6px;
+      margin-bottom: 0;
+    }
+
+    .btn-full { width: 100%; padding: 14px; font-size: 0.95rem; border-radius: 6px; }
+
+    /* ── SUCCESS ─────────────────────────────────────── */
+    .success-card {
+      text-align: center;
+      padding: 80px 20px;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    .success-logo {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      margin: 0 auto 24px;
+      display: block;
+    }
+
+    .success-card h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.4rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+    }
+
+    .success-card p { color: var(--muted); line-height: 1.7; margin-bottom: 30px; font-size: 0.93rem; }
+
+    /* ── ADMIN ───────────────────────────────────────── */
+    .admin-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    .admin-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .admin-header h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 0.06em;
+    }
+
+    .admin-header p { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 28px;
+    }
+
+    .stat-card {
+      background: var(--card);
+      padding: 22px 24px;
+    }
+
+    .stat-label {
+      font-size: 0.68rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .stat-val {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.4rem;
+      letter-spacing: 0.04em;
+      color: var(--white);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 6px 16px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      transition: all 0.15s;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      border-color: var(--white);
+      color: var(--white);
+      background: rgba(255,255,255,0.05);
+    }
+
+    .bookings-table { width: 100%; border-collapse: collapse; }
+
+    .bookings-table th {
+      text-align: left;
+      font-size: 0.67rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      font-weight: 700;
+    }
+
+    .bookings-table td {
+      padding: 14px;
+      border-bottom: 1px solid #181818;
+      font-size: 0.86rem;
+      vertical-align: middle;
+    }
+
+    .bookings-table tr:hover td { background: #111; }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 3px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .badge-pending   { background: rgba(230,126,34,0.12); color: var(--orange); border: 1px solid rgba(230,126,34,0.4); }
+    .badge-confirmed { background: rgba(52,152,219,0.12); color: var(--blue);   border: 1px solid rgba(52,152,219,0.4); }
+    .badge-completed { background: rgba(46,204,113,0.12); color: var(--green);  border: 1px solid rgba(46,204,113,0.4); }
+    .badge-cancelled { background: rgba(231,76,60,0.12);  color: var(--red);    border: 1px solid rgba(231,76,60,0.4); }
+
+    .action-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--muted);
+    }
+
+    .empty-state .icon { font-size: 2.5rem; margin-bottom: 14px; opacity: 0.4; }
+
+    /* ── LOGIN MODAL ─────────────────────────────────── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+    }
+
+    .modal-overlay.hidden { display: none; }
+
+    .modal {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+      width: min(400px, 90vw);
+      text-align: center;
+    }
+
+    .modal-logo {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      margin: 0 auto 20px;
+      display: block;
+    }
+
+    .modal h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .modal p { color: var(--muted); font-size: 0.85rem; margin-bottom: 22px; }
+    .modal .form-group { text-align: left; }
+
+    .modal-err {
+      color: var(--red);
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+      display: none;
+    }
+
+    /* ── TOAST ───────────────────────────────────────── */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--white);
+      border-radius: 6px;
+      padding: 12px 18px;
+      font-size: 0.85rem;
+      z-index: 300;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s;
+      max-width: 300px;
+    }
+
+    .toast.show { transform: translateY(0); opacity: 1; }
+    .toast.error { border-left-color: var(--red); }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-logo { display: flex; align-items: center; gap: 10px; }
+    .footer-logo img { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border); object-fit: cover; }
+    .footer-brand { font-family: 'Satisfy', cursive; font-size: 1rem; color: var(--muted); }
+    .footer-copy { font-size: 0.75rem; color: #444; }
+    .footer-socials { display: flex; gap: 14px; align-items: center; }
+    .footer-social-link { color: var(--muted); font-size: 0.75rem; text-decoration: none; letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.2s; }
+    .footer-social-link:hover { color: var(--white); }
+
+    /* ── GALLERY ─────────────────────────────────────── */
+    .gallery-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 64px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+    }
+
+    .gallery-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .gallery-card-imgs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: var(--border);
+    }
+
+    .gallery-img {
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      width: 100%;
+      display: block;
+      background: #111;
+    }
+
+    .gallery-img-placeholder {
+      aspect-ratio: 4/3;
+      background: #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      color: #333;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .gallery-label {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .gallery-label span {
+      padding: 6px 10px;
+      color: var(--muted);
+    }
+
+    .gallery-label span:first-child { border-right: 1px solid var(--border); }
+
+    .gallery-caption {
+      padding: 10px 14px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── CUSTOMER AUTH ───────────────────────────────── */
+    .auth-tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+
+    .auth-tab {
+      flex: 1;
+      padding: 10px;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      transition: all 0.2s;
+    }
+
+    .auth-tab.active { color: var(--white); border-bottom-color: var(--white); }
+
+    /* ── CUSTOMER DASHBOARD ──────────────────────────── */
+    .customer-wrap {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .customer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .customer-greeting {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+    }
+
+    .customer-greeting span { color: var(--muted); font-size: 1rem; display: block; font-family: 'Inter', sans-serif; letter-spacing: 0; margin-top: 2px; }
+
+    .customer-bookings-title {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .customer-booking-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .cb-service { font-weight: 600; font-size: 0.9rem; }
+    .cb-date { font-size: 0.78rem; color: var(--muted); margin-top: 3px; }
+    .cb-price { font-size: 1rem; font-weight: 700; color: var(--white); }
+
+    /* ── CONTACT / ABOUT ─────────────────────────────── */
+    .contact-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 48px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) { .contact-grid { grid-template-columns: 1fr; } }
+
+    .contact-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px;
+    }
+
+    .contact-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .contact-item:hover { color: var(--white); }
+
+    .contact-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      background: #1a1a1a;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .social-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #1a1a1a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.82rem;
+      transition: all 0.2s;
+    }
+
+    .social-link:hover { border-color: #444; color: var(--white); }
+
+    .social-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .social-ig { background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+    .social-fb { background: #1877f2; }
+
+    .social-name { font-weight: 600; color: var(--white); font-size: 0.85rem; }
+    .social-handle { font-size: 0.72rem; color: var(--muted); margin-top: 1px; }
+
+    /* ── MONTHLY PLANS ───────────────────────────────── */
+    .plans-section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 48px;
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .plan-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      position: relative;
+      transition: border-color 0.2s;
+    }
+
+    .plan-card:hover { border-color: #444; }
+
+    .plan-card.featured {
+      border-color: var(--gold);
+    }
+
+    .plan-badge {
+      position: absolute;
+      top: -1px;
+      right: 20px;
+      background: var(--gold);
+      color: #000;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 0 0 6px 6px;
+    }
+
+    .plan-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.08em;
+    }
+
+    .plan-price {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .plan-amount {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .plan-period {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .plan-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .plan-features li {
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .plan-features li::before {
+      content: '✓';
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .plan-btn {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--white);
+      transition: all 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .plan-btn:hover { background: #1a1a1a; border-color: #555; }
+
+    .plan-card.featured .plan-btn {
+      background: var(--gold);
+      color: #000;
+      border-color: var(--gold);
+    }
+
+    .plan-card.featured .plan-btn:hover { background: var(--gold-l); }
+
+    /* ── EXTRA VEHICLES ──────────────────────────────── */
+    .extra-vehicle {
+      background: #111;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 12px;
+      position: relative;
+    }
+
+    .extra-vehicle-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .remove-vehicle {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: transparent;
+      border: none;
+      color: #444;
+      cursor: pointer;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0;
+      transition: color 0.2s;
+    }
+
+    .remove-vehicle:hover { color: var(--red); }
+
+    .add-vehicle-btn {
+      width: 100%;
+      padding: 10px;
+      margin-top: 12px;
+      border: 1px dashed var(--border);
+      background: transparent;
+      color: var(--muted);
+      border-radius: 6px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      letter-spacing: 0.06em;
+      transition: all 0.2s;
+    }
+
+    .add-vehicle-btn:hover { border-color: #555; color: var(--white); }
+
+    .multi-discount-banner {
+      display: none;
+      background: #0f1a0f;
+      border: 1px solid #1a3a1a;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 0.75rem;
+      color: #2ecc71;
+      margin-top: 10px;
+      text-align: center;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 600px) {
+      nav { padding: 12px 16px; }
+      .form-row { grid-template-columns: 1fr; }
+      .form-card { padding: 22px 16px; }
+      .hero h1 { font-size: 3rem; }
+      .bookings-table { font-size: 0.78rem; }
+      .bookings-table td, .bookings-table th { padding: 9px 7px; }
+    }
+    /* ── INTRO ANIMATION ─────────────────────────────── */
+    #intro-overlay {
+      position: fixed;
+      inset: 0;
+      background: #020202;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    #intro-overlay.done {
+      overflow: visible !important;
+      animation: curtainUp 1.1s cubic-bezier(0.76,0,0.24,1) forwards;
+    }
+
+    @keyframes curtainUp {
+      0%   { transform: translateY(0); }
+      100% { transform: translateY(-110%); }
+    }
+
+    /* Wave edge that hangs below overlay during exit */
+    .intro-wave-edge {
+      position: absolute;
+      bottom: -118px;
+      left: -2%;
+      width: 104%;
+      height: 120px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0s;
+    }
+
+    #intro-overlay.done .intro-wave-edge {
+      opacity: 1;
+    }
+
+    /* Speed lines background */
+    .intro-lines {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      opacity: 0;
+      animation: linesAppear 0.4s ease 0.1s forwards;
+    }
+
+    @keyframes linesAppear {
+      to { opacity: 1; }
+    }
+
+    .intro-lines::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 60px,
+        rgba(74,134,200,0.03) 60px,
+        rgba(74,134,200,0.03) 61px
+      );
+      animation: speedLines 0.6s ease 0.1s both;
+      transform: skewX(-15deg) scaleX(2);
+    }
+
+    @keyframes speedLines {
+      0%   { transform: skewX(-15deg) scaleX(0) translateX(-100%); opacity: 0; }
+      60%  { transform: skewX(-15deg) scaleX(2) translateX(0);     opacity: 1; }
+      100% { transform: skewX(-15deg) scaleX(2) translateX(0);     opacity: 1; }
+    }
+
+    /* Flash */
+    .intro-flash {
+      position: absolute;
+      inset: 0;
+      background: #fff;
+      opacity: 0;
+      animation: flashIn 0.5s ease 0s forwards;
+    }
+
+    @keyframes flashIn {
+      0%   { opacity: 0; }
+      15%  { opacity: 0.06; }
+      30%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    /* Spotlight sweep */
+    .intro-spotlight {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 500px 300px at 120% 50%, rgba(74,134,200,0.12) 0%, transparent 70%);
+      animation: spotlightSweep 1.4s cubic-bezier(0.25,0.46,0.45,0.94) 0.3s forwards;
+      opacity: 0;
+    }
+
+    @keyframes spotlightSweep {
+      0%   { opacity: 0; background-position: 150% 50%; transform: translateX(60%); }
+      20%  { opacity: 1; }
+      60%  { opacity: 1; transform: translateX(0%); }
+      100% { opacity: 0.3; transform: translateX(-20%); }
+    }
+
+    /* Logo */
+    .intro-logo-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.4) rotate(-8deg);
+      animation: logoSlam 0.5s cubic-bezier(0.34,1.4,0.64,1) 0.5s forwards;
+      border: 2px solid #4a86c8;
+      box-shadow: 0 0 0 rgba(74,134,200,0);
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes logoSlam {
+      0%   { opacity: 0; transform: scale(1.6) rotate(-8deg); }
+      60%  { opacity: 1; transform: scale(0.95) rotate(1deg); box-shadow: 0 0 60px rgba(74,134,200,0.5); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg);    box-shadow: 0 0 30px rgba(74,134,200,0.25); }
+    }
+
+    /* Brand name — each word slides up independently */
+    .intro-brand {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 9vw, 6rem);
+      letter-spacing: 0.14em;
+      color: var(--white);
+      display: flex;
+      gap: 0.25em;
+      overflow: hidden;
+      position: relative;
+      z-index: 2;
+      line-height: 1;
+    }
+
+    .intro-word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(60px);
+    }
+
+    .intro-word:nth-child(1) { animation: wordUp 0.5s cubic-bezier(0.22,1,0.36,1) 0.85s forwards; }
+    .intro-word:nth-child(2) { animation: wordUp 0.5s cubic-bezier(0.22,1,0.36,1) 0.95s forwards; }
+    .intro-word:nth-child(3) { animation: wordUp 0.5s cubic-bezier(0.22,1,0.36,1) 1.05s forwards; }
+
+    @keyframes wordUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Gold accent line that wipes across */
+    .intro-line-wrap {
+      position: relative;
+      width: 280px;
+      height: 2px;
+      margin-top: 16px;
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .intro-line {
+      position: absolute;
+      left: 0; top: 0;
+      height: 2px;
+      width: 100%;
+      background: linear-gradient(90deg, #4a86c8, rgba(74,134,200,0.3));
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: lineWipe 0.6s cubic-bezier(0.22,1,0.36,1) 1.3s forwards;
+    }
+
+    @keyframes lineWipe {
+      to { transform: scaleX(1); }
+    }
+
+    /* Tagline */
+    .intro-sub {
+      font-size: 0.65rem;
+      letter-spacing: 0.4em;
+      color: #4a86c8;
+      text-transform: uppercase;
+      opacity: 0;
+      margin-top: 10px;
+      transform: translateY(10px);
+      animation: subUp 0.5s ease 1.5s forwards;
+      z-index: 2;
+    }
+
+    @keyframes subUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Particle sparks */
+    .intro-spark {
+      position: absolute;
+      width: 2px;
+      border-radius: 1px;
+      opacity: 0;
+    }
+
+    .intro-spark:nth-child(1)  { height: 60px;  background: #4a86c8; top: 20%; left: 15%; animation: sparkShoot 0.6s ease 0.6s forwards; transform: rotate(30deg); }
+    .intro-spark:nth-child(2)  { height: 40px;  background: #4a86c8; top: 70%; left: 10%; animation: sparkShoot 0.5s ease 0.7s forwards; transform: rotate(-20deg); }
+    .intro-spark:nth-child(3)  { height: 80px;  background: #6a9fd8; top: 30%; right: 12%; animation: sparkShoot 0.7s ease 0.65s forwards; transform: rotate(-35deg); }
+    .intro-spark:nth-child(4)  { height: 50px;  background: #4a86c8; top: 75%; right: 18%; animation: sparkShoot 0.55s ease 0.75s forwards; transform: rotate(25deg); }
+    .intro-spark:nth-child(5)  { height: 30px;  background: #8ab8e8; top: 50%; left: 5%;  animation: sparkShoot 0.45s ease 0.8s forwards;  transform: rotate(10deg); }
+    .intro-spark:nth-child(6)  { height: 70px;  background: #4a86c8; top: 15%; right: 8%; animation: sparkShoot 0.65s ease 0.55s forwards; transform: rotate(-15deg); }
+
+    @keyframes sparkShoot {
+      0%   { opacity: 0; transform: var(--r, rotate(0)) translateY(0) scaleY(0); }
+      30%  { opacity: 1; transform: var(--r, rotate(0)) translateY(-20px) scaleY(1); }
+      100% { opacity: 0; transform: var(--r, rotate(0)) translateY(-60px) scaleY(0.5); }
+    }
+
+    /* ── ADMIN ENHANCEMENTS ──────────────────────────────── */
+    .stat-card { transition: background 0.2s, transform 0.15s; cursor: default; }
+    .stat-card:hover { background: #181818; transform: translateY(-1px); }
+
+    /* search */
+    .admin-search-wrap { position: relative; margin-bottom: 14px; }
+    .admin-search {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--white);
+      padding: 10px 14px 10px 38px;
+      font-size: 0.88rem;
+      outline: none;
+      font-family: 'Inter', sans-serif;
+      transition: border-color 0.15s;
+    }
+    .admin-search:focus { border-color: #555; }
+    .admin-search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+      font-size: 0.9rem;
+    }
+
+    /* color-coded status left border */
+    .bookings-table tr { cursor: pointer; }
+    .bookings-table tr[data-status="Pending"]   td:first-child { border-left: 3px solid var(--orange); }
+    .bookings-table tr[data-status="Confirmed"] td:first-child { border-left: 3px solid var(--blue);   }
+    .bookings-table tr[data-status="Completed"] td:first-child { border-left: 3px solid var(--green);  }
+    .bookings-table tr[data-status="Cancelled"] td:first-child { border-left: 3px solid #2a2a2a; }
+
+    /* expandable detail row */
+    .booking-expand-row td { padding: 0 !important; border-bottom: none !important; }
+    .booking-expand-inner {
+      background: #0b0b0b;
+      border-top: 1px solid #1a1a1a;
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 14px;
+    }
+    .ei-label { font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; color: #444; margin-bottom: 3px; }
+    .ei-val   { font-size: 0.8rem; color: var(--white); line-height: 1.5; }
+
+    /* confetti */
+    @keyframes confettiFall {
+      0%   { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+      100% { opacity: 0; transform: translateY(120px) rotate(600deg) scale(0.1); }
+    }
+    .confetti-p {
+      position: fixed;
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: confettiFall var(--dur, 0.9s) ease-out var(--delay, 0s) forwards;
+    }
+
+    /* mini revenue sparkline */
+    .sparkline-wrap {
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      height: 28px;
+      margin-top: 8px;
+    }
+    .spark-bar {
+      flex: 1;
+      border-radius: 2px 2px 0 0;
+      background: rgba(201,168,76,0.2);
+      min-height: 2px;
+      transition: background 0.2s;
+      position: relative;
+    }
+    .spark-bar:hover { background: rgba(201,168,76,0.55); }
+    .spark-bar-today { background: rgba(201,168,76,0.5); }
+
+    .stat-card.revenue-card { overflow: visible; }
+  </style>
+</head>
+<body>
+
+  <!-- INTRO OVERLAY -->
+  <div id="intro-overlay">
+    <svg class="intro-wave-edge" viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%"   stop-color="#1a3a5c"/>
+          <stop offset="30%"  stop-color="#4a86c8"/>
+          <stop offset="60%"  stop-color="#2a5688"/>
+          <stop offset="100%" stop-color="#1a3a5c"/>
+        </linearGradient>
+      </defs>
+      <path d="M0,40 C120,0 240,80 360,40 C480,0 600,80 720,40 C840,0 960,80 1080,40 C1200,0 1320,80 1440,40 L1440,120 L0,120 Z" fill="url(#waveGrad)" opacity="0.95"/>
+      <path d="M0,60 C100,20 220,100 360,60 C500,20 620,100 750,60 C880,20 1010,100 1140,60 C1270,20 1370,90 1440,60 L1440,120 L0,120 Z" fill="#020202" opacity="0.5"/>
+    </svg>
+    <div class="intro-flash"></div>
+    <div class="intro-lines"></div>
+    <div class="intro-spotlight"></div>
+    <div class="intro-spark"></div>
+    <div class="intro-spark"></div>
+    <div class="intro-spark"></div>
+    <div class="intro-spark"></div>
+    <div class="intro-spark"></div>
+    <div class="intro-spark"></div>
+    <img src="./CLear.COAT.Culture.png" class="intro-logo-img" alt="ClearCoatCulture" />
+    <div class="intro-brand">
+      <span class="intro-word">Clear</span>
+      <span class="intro-word">Coat</span>
+      <span class="intro-word">Culture</span>
+    </div>
+    <div class="intro-line-wrap"><div class="intro-line"></div></div>
+    <div class="intro-sub">Mobile Auto Detailing</div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo-wrap">
+      <img src="./CLear.COAT.Culture.png" alt="ClearCoatCulture Logo" class="logo-img" />
+      <div class="logo-text">
+        <span class="logo-main">Clear Coat Culture</span>
+        <span class="logo-sub">Mobile Auto Detailing</span>
+      </div>
+    </div>
+    <div class="nav-btns">
+      <button class="btn btn-ghost" onclick="showView('booking')">Book Now</button>
+      <button class="btn btn-ghost" id="nav-customer-btn" onclick="openCustomerAuth()">Log In</button>
+      <button class="btn btn-white" onclick="openAdmin()">Admin</button>
+    </div>
+  </nav>
+
+  <!-- ═══ BOOKING VIEW ═══════════════════════════════════ -->
+  <div id="view-booking" class="view active">
+
+    <!-- Hero -->
+    <div class="hero">
+      <img src="./CLear.COAT.Culture.png" alt="ClearCoatCulture" class="hero-logo" />
+      <div class="hero-eyebrow">Mobile Auto Detailing · We Come To You</div>
+      <h1>Your Ride,<br /><em>Perfected</em></h1>
+      <p>Professional mobile detailing delivered to your driveway. No hassle, showroom results.</p>
+      <div class="lightning-div">
+        <span class="lightning-icon van-stage" onclick="washBolt()" title="Click me!">
+          <span class="van-wrap">
+            <span class="van-anim" id="van-anim">🏎️💦</span>
+          </span>
+          <span class="soap-burst" id="soap-burst">✨</span>
+          <span class="bolt-char" id="bolt-char">
+            <img src="./Untitled design.png" width="100" style="display:block;margin:0 auto;filter:invert(1);opacity:0.7;transition:opacity 0.3s,filter 0.3s;" />
+          </span>
+        </span>
+      </div>
+      <div id="bolt-counter" style="font-size:0.65rem;color:#333;letter-spacing:0.15em;text-transform:uppercase;margin-top:4px;margin-bottom:8px;transition:color 0.3s;"></div>
+    </div>
+
+    <!-- Services -->
+    <div class="services-section">
+      <div class="section-label">Services</div>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+
+    <!-- Add-Ons -->
+    <div class="addons-section">
+      <div class="section-label">Add-Ons</div>
+      <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
+        <div style="flex:1;min-width:180px;border:1px solid var(--border);border-radius:6px;padding:10px 14px;">
+          <div style="font-size:0.62rem;font-weight:600;color:var(--muted);letter-spacing:0.14em;">2 ADD-ONS · 10% OFF</div>
+          <div style="font-size:0.75rem;color:var(--white);margin-top:2px;">Applied automatically at checkout</div>
+        </div>
+        <div style="flex:1;min-width:180px;border:1px solid var(--border);border-radius:6px;padding:10px 14px;">
+          <div style="font-size:0.62rem;font-weight:600;color:var(--muted);letter-spacing:0.14em;">3+ ADD-ONS · 15% OFF</div>
+          <div style="font-size:0.75rem;color:var(--white);margin-top:2px;">Applied automatically at checkout</div>
+        </div>
+      </div>
+      <div class="addons-grid" id="addons-grid"></div>
+    </div>
+
+    <!-- Monthly Plans -->
+    <div class="plans-section">
+      <div class="section-label">Monthly Plans</div>
+      <p style="text-align:center;font-size:0.72rem;color:#444;margin:-6px 0 22px;letter-spacing:0.04em;">3-month minimum · price locked for the life of your plan</p>
+      <div class="plans-grid">
+
+        <div class="plan-card">
+          <div class="plan-name">Basic</div>
+          <div class="plan-price">
+            <span class="plan-amount">$45</span>
+            <span class="plan-period">/month</span>
+          </div>
+          <div style="font-size:0.7rem;color:#555;margin-top:-8px;">$135 total for 3-month contract</div>
+          <ul class="plan-features">
+            <li>Express Wash once a month</li>
+            <li>Hand wash, dry & windows</li>
+            <li>Tires dressed</li>
+            <li>We come to you</li>
+            <li>3-month minimum · auto-renews</li>
+          </ul>
+          <button class="plan-btn" onclick="selectPlan('Basic Monthly — $45/mo (3-month contract)')">Get Started</button>
+        </div>
+
+        <div class="plan-card featured">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-name">Standard</div>
+          <div class="plan-price">
+            <span class="plan-amount">$75</span>
+            <span class="plan-period">/month</span>
+          </div>
+          <div style="font-size:0.7rem;color:#555;margin-top:-8px;">$225 total for 3-month contract</div>
+          <ul class="plan-features">
+            <li>Express Wash + Interior monthly</li>
+            <li>Hand wash, dry & windows</li>
+            <li>Tires dressed</li>
+            <li>Interior vacuum & wipe-down</li>
+            <li>3-month minimum · auto-renews</li>
+          </ul>
+          <button class="plan-btn" onclick="selectPlan('Standard Monthly — $75/mo (3-month contract)')">Get Started</button>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-name">Premium</div>
+          <div class="plan-price">
+            <span class="plan-amount">$120</span>
+            <span class="plan-period">/month</span>
+          </div>
+          <div style="font-size:0.7rem;color:#555;margin-top:-8px;">$360 total for 3-month contract</div>
+          <ul class="plan-features">
+            <li>Full Detail once a month</li>
+            <li>Complete interior & exterior</li>
+            <li>Tires, wheels & windows</li>
+            <li>Tire shine included</li>
+            <li>Priority scheduling</li>
+            <li>3-month minimum · auto-renews</li>
+          </ul>
+          <button class="plan-btn" onclick="selectPlan('Premium Monthly — $120/mo (3-month contract)')">Get Started</button>
+        </div>
+
+      </div>
+      <p style="text-align:center;font-size:0.68rem;color:#333;margin-top:14px;">Cancel after 3 months with 7 days notice · 48hr cancellation policy</p>
+    </div>
+
+    <!-- Form -->
+    <div class="booking-wrap">
+      <div class="form-card">
+        <h2>Book Your Detail</h2>
+        <div class="sub">Fill this out and we'll confirm within 24 hours.</div>
+
+        <form id="booking-form" onsubmit="submitBooking(event)">
+
+          <div class="section-label">Contact Info</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" id="f-firstname" required placeholder="Jordan" />
+            </div>
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" id="f-lastname" required placeholder="Smith" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone *</label>
+              <input type="tel" id="f-phone" required placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" id="f-email" required placeholder="you@email.com" />
+            </div>
+          </div>
+
+          <hr class="divider" />
+          <div class="section-label">Vehicle Info</div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Make *</label>
+              <input type="text" id="f-make" required placeholder="Nissan" />
+            </div>
+            <div class="form-group">
+              <label>Model *</label>
+              <input type="text" id="f-model" required placeholder="Skyline" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Year</label>
+              <input type="number" id="f-year" placeholder="2022" min="1980" max="2030" />
+            </div>
+            <div class="form-group">
+              <label>Vehicle Size *</label>
+              <select id="f-size" required onchange="updateSummary()">
+                <option value="">Select…</option>
+                <option>Sedan / Coupe</option>
+                <option>SUV / Crossover</option>
+                <option>Truck</option>
+                <option>Van / Minivan</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;">
+            <div style="flex:1;min-width:160px;border:1px solid var(--border);border-radius:6px;padding:10px 14px;">
+              <div style="font-size:0.62rem;font-weight:600;color:var(--muted);letter-spacing:0.14em;">2 VEHICLES · 10% OFF</div>
+              <div style="font-size:0.75rem;color:var(--white);margin-top:2px;">Applied automatically at checkout</div>
+            </div>
+            <div style="flex:1;min-width:160px;border:1px solid var(--border);border-radius:6px;padding:10px 14px;">
+              <div style="font-size:0.62rem;font-weight:600;color:var(--muted);letter-spacing:0.14em;">3+ VEHICLES · 15% OFF</div>
+              <div style="font-size:0.75rem;color:var(--white);margin-top:2px;">Applied automatically at checkout</div>
+            </div>
+          </div>
+          <div id="extra-vehicles"></div>
+          <div class="multi-discount-banner" id="multi-discount-banner">Multi-vehicle discount applied — reflected in your order summary below.</div>
+          <button type="button" class="add-vehicle-btn" onclick="addVehicle()">+ Add Another Vehicle</button>
+
+          <hr class="divider" />
+          <div class="section-label">Service & Schedule</div>
+
+          <div class="form-group">
+            <label>Service *</label>
+            <select id="f-service" required onchange="updateSummary()">
+              <option value="">Select service…</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Date *</label>
+              <input type="date" id="f-date" required />
+            </div>
+            <div class="form-group">
+              <label>Preferred Time *</label>
+              <select id="f-time" required>
+                <option value="">Select time…</option>
+                <option>8:00 AM</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Service Address *</label>
+            <input type="text" id="f-address" required placeholder="123 Main St, City, State" />
+          </div>
+
+          <div class="form-group">
+            <label>Notes (optional)</label>
+            <textarea id="f-notes" placeholder="Any special requests or info about your vehicle…"></textarea>
+          </div>
+
+          <hr class="divider" />
+
+          <div class="order-summary" id="order-summary" style="display:none;">
+            <div class="order-row"><span>Service</span><span id="sum-service">–</span></div>
+            <div class="order-row"><span>Vehicle Size</span><span id="sum-size">–</span></div>
+            <div class="order-row"><span>Est. Duration</span><span id="sum-time">–</span></div>
+            <div id="sum-addons-wrap"></div>
+            <div id="sum-multivehicle-wrap"></div>
+            <div class="order-row total"><span>Estimated Total</span><span id="sum-price">–</span></div>
+          </div>
+
+          <button type="submit" class="btn btn-white btn-full">Request Appointment ⚡</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Contact & About -->
+    <div class="contact-section">
+      <div class="section-label">Get In Touch</div>
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <h3>About Us</h3>
+          <p>ClearCoat Culture is Crestview, FL's mobile auto detailing service. We bring the detail shop to your driveway — no drop-off, no wait. Just a clean, showroom-ready ride.</p>
+          <a class="contact-item" href="tel:4482504349">
+            <div class="contact-icon">📞</div>
+            (448) 250-4349
+          </a>
+          <a class="contact-item" href="mailto:victorlandon18@gmail.com">
+            <div class="contact-icon">✉️</div>
+            victorlandon18@gmail.com
+          </a>
+          <a class="contact-item" href="#">
+            <div class="contact-icon">📍</div>
+            Crestview, FL & surrounding areas
+          </a>
+        </div>
+
+        <div class="contact-card social-card">
+          <h3>Follow Us</h3>
+          <a class="social-link" href="https://instagram.com/clearcoatculture" target="_blank">
+            <div class="social-icon social-ig">📸</div>
+            <div>
+              <div class="social-name">Instagram</div>
+              <div class="social-handle">@clearcoatculture</div>
+            </div>
+          </a>
+          <a class="social-link" href="https://facebook.com/clearcoatculture" target="_blank">
+            <div class="social-icon social-fb">👍</div>
+            <div>
+              <div class="social-name">Facebook</div>
+              <div class="social-handle">@clearcoatculture</div>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-logo">
+        <img src="./CLear.COAT.Culture.png" alt="logo" />
+        <span class="footer-brand">Clear Coat Culture</span>
+      </div>
+      <div class="footer-socials">
+        <a class="footer-social-link" href="https://instagram.com/clearcoatculture" target="_blank">Instagram</a>
+        <a class="footer-social-link" href="https://facebook.com/clearcoatculture" target="_blank">Facebook</a>
+      </div>
+      <div class="footer-copy">© 2026 ClearCoatCulture · Crestview, FL</div>
+    </div>
+  </div>
+
+  <!-- ═══ SUCCESS VIEW ════════════════════════════════════ -->
+  <div id="view-success" class="view">
+    <div class="success-card">
+      <img src="./CLear.COAT.Culture.png" alt="ClearCoatCulture" class="success-logo" />
+      <h2>Request Received!</h2>
+      <p>Thanks for booking with ClearCoatCulture. We'll reach out within 24 hours to confirm your appointment details.</p>
+      <button class="btn btn-white" onclick="showView('booking'); resetForm()">Book Another Detail</button>
+    </div>
+  </div>
+
+  <!-- ═══ CUSTOMER VIEW ═══════════════════════════════════ -->
+  <div id="view-customer" class="view">
+    <div class="customer-wrap">
+      <div class="customer-header">
+        <div>
+          <div class="customer-greeting" id="customer-greeting">Welcome Back</div>
+          <span id="customer-email-display" style="font-size:0.78rem;color:var(--muted);"></span>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn-ghost" onclick="showView('booking')">Book Now</button>
+          <button class="btn btn-ghost" onclick="customerLogout()">Log Out</button>
+        </div>
+      </div>
+      <div class="customer-bookings-title">Your Bookings</div>
+      <div id="customer-bookings-list"></div>
+    </div>
+  </div>
+
+  <!-- Customer Auth Modal -->
+  <div class="modal-overlay hidden" id="customer-auth-modal">
+    <div class="modal">
+      <img src="./CLear.COAT.Culture.png" alt="logo" class="modal-logo" />
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-login" onclick="switchAuthTab('login')">Log In</button>
+        <button class="auth-tab" id="tab-register" onclick="switchAuthTab('register')">Create Account</button>
+      </div>
+
+      <div id="auth-login-form">
+        <div class="form-group"><label>Email</label><input type="email" id="auth-email" placeholder="you@email.com" /></div>
+        <div class="form-group"><label>Password</label><input type="password" id="auth-password" placeholder="••••••••" /></div>
+        <div class="modal-err" id="auth-err"></div>
+        <button class="btn btn-white btn-full" style="margin-top:8px;" onclick="customerLogin()">Log In</button>
+      </div>
+
+      <div id="auth-register-form" style="display:none;">
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" id="reg-firstname" placeholder="Jordan" /></div>
+          <div class="form-group"><label>Last Name</label><input type="text" id="reg-lastname" placeholder="Smith" /></div>
+        </div>
+        <div class="form-group"><label>Email</label><input type="email" id="reg-email" placeholder="you@email.com" /></div>
+        <div class="form-group"><label>Password</label><input type="password" id="reg-password" placeholder="Min. 6 characters" /></div>
+        <div class="modal-err" id="reg-err"></div>
+        <button class="btn btn-white btn-full" style="margin-top:8px;" onclick="customerRegister()">Create Account</button>
+      </div>
+
+      <button class="btn btn-ghost btn-full" style="margin-top:8px;" onclick="closeCustomerAuth()">Cancel</button>
+    </div>
+  </div>
+
+  <!-- ═══ ADMIN VIEW ═══════════════════════════════════════ -->
+  <div id="view-admin" class="view">
+    <div class="admin-wrap">
+      <div class="admin-header">
+        <div>
+          <h2>Booking Dashboard</h2>
+          <p>Manage your ClearCoatCulture appointments</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button class="btn btn-ghost btn-sm" onclick="exportCSV()">Export CSV</button>
+          <button class="btn btn-ghost btn-sm" onclick="clearAllBookings()" style="color:#e74c3c;border-color:#333;">Clear All</button>
+        </div>
+      </div>
+
+      <div class="stats-row" id="stats-row"></div>
+
+      <div class="admin-search-wrap">
+        <span class="admin-search-icon">🔍</span>
+        <input type="text" id="admin-search" class="admin-search" placeholder="Search customer, vehicle, service…" oninput="renderBookings()" />
+      </div>
+
+      <div class="filter-row">
+        <button class="filter-btn active" onclick="filterBookings('all', this)">All</button>
+        <button class="filter-btn" onclick="filterBookings('Pending', this)">Pending</button>
+        <button class="filter-btn" onclick="filterBookings('Confirmed', this)">Confirmed</button>
+        <button class="filter-btn" onclick="filterBookings('Completed', this)">Completed</button>
+        <button class="filter-btn" onclick="filterBookings('Cancelled', this)">Cancelled</button>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table class="bookings-table">
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Contact</th>
+              <th>Vehicle</th>
+              <th>Service</th>
+              <th>Date & Time</th>
+              <th>Address</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="bookings-tbody"></tbody>
+        </table>
+      </div>
+      <div id="empty-state" class="empty-state" style="display:none;">
+        <div class="icon">🌺</div>
+        <div style="font-size:0.9rem;">No bookings yet — share your booking page to get started.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ LOGIN MODAL ══════════════════════════════════════ -->
+  <div class="modal-overlay hidden" id="login-modal">
+    <div class="modal">
+      <img src="./CLear.COAT.Culture.png" alt="logo" class="modal-logo" />
+      <h3>Admin Access</h3>
+      <p>Enter your password to manage bookings</p>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="admin-pw" placeholder="••••••••" onkeydown="if(event.key==='Enter')checkLogin()" />
+      </div>
+      <div class="modal-err" id="login-err">Incorrect password. Try again.</div>
+      <button class="btn btn-white btn-full" style="margin-top:10px;" onclick="checkLogin()">Enter Dashboard</button>
+      <button class="btn btn-ghost btn-full" style="margin-top:8px;" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+<script>
+  // ── SERVICES ──────────────────────────────────────────
+  const SERVICES = [
+    {
+      name: 'Express Wash', price: 50,
+      desc: 'Hand wash, dry, windows, tires dressed.',
+      sizes: [
+        { label: 'Sedan / Coupe',   price: 50, time: '~45 min' },
+        { label: 'SUV / Crossover', price: 60, time: '~1 hr' },
+        { label: 'Truck',           price: 60, time: '~1 hr' },
+        { label: 'Van / Minivan',   price: 65, time: '~1 hr 15 min' },
+      ]
+    },
+    {
+      name: 'Interior Detail', price: 60,
+      desc: 'Deep vacuum, steam clean, wipe-down, windows.',
+      sizes: [
+        { label: 'Sedan / Coupe',   price: 60, time: '~1.5 hrs' },
+        { label: 'SUV / Crossover', price: 75, time: '~2 hrs' },
+        { label: 'Truck',           price: 75, time: '~2 hrs' },
+        { label: 'Van / Minivan',   price: 85, time: '~2.5 hrs' },
+      ]
+    },
+    {
+      name: 'Full Detail', price: 110,
+      desc: 'Complete interior + exterior detail package.',
+      sizes: [
+        { label: 'Sedan / Coupe',   price: 110, time: '~2.5 hrs' },
+        { label: 'SUV / Crossover', price: 130, time: '~3 hrs' },
+        { label: 'Truck',           price: 130, time: '~3 hrs' },
+        { label: 'Van / Minivan',   price: 145, time: '~3.5 hrs' },
+      ]
+    },
+  ];
+
+  const ADD_ONS = [
+    { name: 'Ceramic Sealant',   price: 40, desc: 'Protective nano-sealant for lasting shine & water beading.' },
+    { name: 'Pet Hair Removal',  price: 35, desc: 'Deep vacuum & lint treatment to eliminate stubborn pet hair.' },
+    { name: 'Stain Removal',     price: 35, desc: 'Targeted spot treatment for seats, carpet & upholstery.' },
+    { name: 'Engine Bay Detail', price: 50, desc: 'Degrease, rinse & detail the engine bay for a clean look.' },
+    { name: 'Tire Shine',          price: 10, desc: 'High-gloss tire dressing for a deep, wet shine finish.' },
+    { name: 'Leather Conditioning', price: 35, desc: 'Deep condition & protect leather seats from cracking & fading.' },
+    { name: 'Interior Shampoo',    price: 30, desc: 'Full shampoo of seats, carpet & floor mats for a deep clean.' },
+  ];
+
+  let selectedAddOns = new Set();
+
+  // ── ADMIN PASSWORD ─────────────────────────────────────
+  // Change this to your own password!
+  const ADMIN_PASSWORD = 'yeezy350';
+
+  // ── STATE ─────────────────────────────────────────────
+  let bookings = JSON.parse(localStorage.getItem('ccc_bookings') || '[]');
+  let currentFilter = 'all';
+
+  // ── INIT ──────────────────────────────────────────────
+  (function init() {
+    const grid = document.getElementById('services-grid');
+    const sel  = document.getElementById('f-service');
+
+    SERVICES.forEach(s => {
+      const card = document.createElement('div');
+      card.className = 'service-card';
+      const sizesHTML = s.sizes ? `
+        <div class="size-breakdown">
+          <div class="size-row-head"><span>Vehicle</span><span>Price · Time</span></div>
+          ${s.sizes.map(sz => `<div class="size-row"><span>${sz.label}</span><span>$${sz.price} · ${sz.time}</span></div>`).join('')}
+        </div>` : '';
+      card.innerHTML = `
+        <div class="service-name">${s.name}${s.sale ? '<span class="sale-badge">SALE</span>' : ''}</div>
+        <div class="service-price">${s.sale ? `<span class="orig-price">From $${s.originalPrice}</span>` : ''}From $${s.price}</div>
+        <div class="service-desc">${s.desc}</div>
+        ${sizesHTML}
+      `;
+      card.onclick = () => {
+        document.querySelectorAll('.service-card').forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+        document.getElementById('f-service').value = s.name;
+        updateSummary();
+        document.getElementById('booking-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+      grid.appendChild(card);
+
+      const opt = document.createElement('option');
+      opt.value = s.name;
+      opt.textContent = s.sale ? `${s.name} — From $${s.price} (was $${s.originalPrice})` : `${s.name} — From $${s.price}`;
+      sel.appendChild(opt);
+    });
+
+    // Render add-on cards
+    const addonGrid = document.getElementById('addons-grid');
+    ADD_ONS.forEach(a => {
+      const card = document.createElement('div');
+      card.className = 'addon-card';
+      card.innerHTML = `
+        <div class="addon-name">${a.name}</div>
+        <div class="addon-price">+$${a.price}</div>
+        <div class="addon-desc">${a.desc}</div>
+      `;
+      card.onclick = () => {
+        if (selectedAddOns.has(a.name)) {
+          selectedAddOns.delete(a.name);
+          card.classList.remove('selected');
+        } else {
+          selectedAddOns.add(a.name);
+          card.classList.add('selected');
+        }
+        updateSummary();
+      };
+      addonGrid.appendChild(card);
+    });
+
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('f-date').min = today;
+  })();
+
+  // ── CUSTOMER AUTH ─────────────────────────────────────
+  let customers = JSON.parse(localStorage.getItem('ccc_customers') || '[]');
+  let currentCustomer = JSON.parse(localStorage.getItem('ccc_current_customer') || 'null');
+
+  function saveCustomers() { localStorage.setItem('ccc_customers', JSON.stringify(customers)); }
+
+  (function initCustomerNav() {
+    if (currentCustomer) updateNavForCustomer(currentCustomer);
+  })();
+
+  function updateNavForCustomer(c) {
+    const btn = document.getElementById('nav-customer-btn');
+    btn.textContent = c.firstName;
+    btn.onclick = () => showCustomerDashboard();
+  }
+
+  function openCustomerAuth() {
+    if (currentCustomer) { showCustomerDashboard(); return; }
+    document.getElementById('customer-auth-modal').classList.remove('hidden');
+  }
+
+  function closeCustomerAuth() {
+    document.getElementById('customer-auth-modal').classList.add('hidden');
+    document.getElementById('auth-err').style.display = 'none';
+    document.getElementById('reg-err').style.display = 'none';
+  }
+
+  function switchAuthTab(tab) {
+    document.getElementById('auth-login-form').style.display   = tab === 'login'    ? 'block' : 'none';
+    document.getElementById('auth-register-form').style.display = tab === 'register' ? 'block' : 'none';
+    document.getElementById('tab-login').classList.toggle('active',    tab === 'login');
+    document.getElementById('tab-register').classList.toggle('active', tab === 'register');
+  }
+
+  function customerLogin() {
+    const email = document.getElementById('auth-email').value.trim().toLowerCase();
+    const pass  = document.getElementById('auth-password').value;
+    const err   = document.getElementById('auth-err');
+    const c = customers.find(x => x.email === email && x.password === pass);
+    if (!c) { err.textContent = 'Incorrect email or password.'; err.style.display = 'block'; return; }
+    currentCustomer = c;
+    localStorage.setItem('ccc_current_customer', JSON.stringify(c));
+    closeCustomerAuth();
+    updateNavForCustomer(c);
+    showCustomerDashboard();
+  }
+
+  function customerRegister() {
+    const firstName = document.getElementById('reg-firstname').value.trim();
+    const lastName  = document.getElementById('reg-lastname').value.trim();
+    const email     = document.getElementById('reg-email').value.trim().toLowerCase();
+    const pass      = document.getElementById('reg-password').value;
+    const err       = document.getElementById('reg-err');
+    if (!firstName || !email || !pass) { err.textContent = 'Please fill in all fields.'; err.style.display = 'block'; return; }
+    if (pass.length < 6) { err.textContent = 'Password must be at least 6 characters.'; err.style.display = 'block'; return; }
+    if (customers.find(x => x.email === email)) { err.textContent = 'An account with this email already exists.'; err.style.display = 'block'; return; }
+    const c = { firstName, lastName, email, password: pass, createdAt: new Date().toISOString() };
+    customers.push(c);
+    saveCustomers();
+    currentCustomer = c;
+    localStorage.setItem('ccc_current_customer', JSON.stringify(c));
+    closeCustomerAuth();
+    updateNavForCustomer(c);
+    showCustomerDashboard();
+  }
+
+  function customerLogout() {
+    currentCustomer = null;
+    localStorage.removeItem('ccc_current_customer');
+    const btn = document.getElementById('nav-customer-btn');
+    btn.textContent = 'Log In';
+    btn.onclick = openCustomerAuth;
+    showView('booking');
+  }
+
+  function showCustomerDashboard() {
+    if (!currentCustomer) { openCustomerAuth(); return; }
+    document.getElementById('customer-greeting').textContent = `Welcome, ${currentCustomer.firstName}`;
+    document.getElementById('customer-email-display').textContent = currentCustomer.email;
+    const myBookings = bookings.filter(b => b.email && b.email.toLowerCase() === currentCustomer.email);
+    const list = document.getElementById('customer-bookings-list');
+    if (myBookings.length === 0) {
+      list.innerHTML = `<div style="text-align:center;padding:40px;color:var(--muted);font-size:0.85rem;">No bookings yet. <a href="#" style="color:var(--white);" onclick="showView('booking')">Book your first detail →</a></div>`;
+    } else {
+      list.innerHTML = myBookings.map(b => {
+        const statusColors = { Pending: 'var(--orange)', Confirmed: 'var(--blue)', Completed: 'var(--green)', Cancelled: 'var(--red)' };
+        return `<div class="customer-booking-card">
+          <div>
+            <div class="cb-service">${b.service}</div>
+            <div class="cb-date">${b.date} · ${b.time} · ${b.size}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <span style="font-size:0.75rem;font-weight:700;color:${statusColors[b.status] || 'var(--muted)'};">${b.status}</span>
+            <div class="cb-price">$${b.price}</div>
+          </div>
+        </div>`;
+      }).join('');
+    }
+    showView('customer');
+  }
+
+  // ── MULTI-VEHICLE ─────────────────────────────────────
+  let extraVehicles = [];
+  let vehicleCount = 1;
+
+  function addVehicle() {
+    if (vehicleCount >= 4) return;
+    vehicleCount++;
+    const id = vehicleCount;
+    extraVehicles.push(id);
+
+    const wrap = document.getElementById('extra-vehicles');
+    const div = document.createElement('div');
+    div.className = 'extra-vehicle';
+    div.id = `ev-${id}`;
+    div.innerHTML = `
+      <div class="extra-vehicle-label">Vehicle ${id}</div>
+      <button type="button" class="remove-vehicle" onclick="removeVehicle(${id})">✕</button>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Make</label>
+          <input type="text" id="ev-make-${id}" placeholder="Toyota" />
+        </div>
+        <div class="form-group">
+          <label>Model</label>
+          <input type="text" id="ev-model-${id}" placeholder="Camry" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Year</label>
+          <input type="number" id="ev-year-${id}" placeholder="2021" min="1980" max="2030" />
+        </div>
+        <div class="form-group">
+          <label>Vehicle Size</label>
+          <select id="ev-size-${id}" onchange="updateSummary()">
+            <option value="">Select…</option>
+            <option>Sedan / Coupe</option>
+            <option>SUV / Crossover</option>
+            <option>Truck</option>
+            <option>Van / Minivan</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Service</label>
+        <select id="ev-service-${id}" onchange="updateSummary()">
+          <option value="">Select service…</option>
+          ${SERVICES.map(s => `<option value="${s.name}">${s.name} — From $${s.price}</option>`).join('')}
+        </select>
+      </div>
+    `;
+    wrap.appendChild(div);
+    updateSummary();
+    updateMultiDiscount();
+  }
+
+  function removeVehicle(id) {
+    extraVehicles = extraVehicles.filter(v => v !== id);
+    vehicleCount = 1 + extraVehicles.length;
+    document.getElementById(`ev-${id}`).remove();
+    updateSummary();
+    updateMultiDiscount();
+  }
+
+  function updateMultiDiscount() {
+    const banner = document.getElementById('multi-discount-banner');
+    const total = 1 + extraVehicles.length;
+    if (total === 2) { banner.style.display = 'block'; banner.textContent = '🎉 2 vehicles — 10% off your total!'; }
+    else if (total >= 3) { banner.style.display = 'block'; banner.textContent = '🎉 ' + total + ' vehicles — 15% off your total!'; }
+    else { banner.style.display = 'none'; }
+  }
+
+  function getExtraVehiclesData(fallbackSize) {
+    return extraVehicles.map((id, idx) => {
+      const svcName = (document.getElementById(`ev-service-${id}`) || {}).value || '';
+      const evSize  = (document.getElementById(`ev-size-${id}`) || {}).value || fallbackSize;
+      const s = SERVICES.find(x => x.name === svcName);
+      if (!s) return { id, idx, label: `Vehicle ${idx + 2}`, price: 0, svcName: '' };
+      let p = s.price;
+      if (s.sizes) { const m = s.sizes.find(sz => sz.label === evSize); if (m) p = m.price; }
+      else {
+        if (evSize === 'SUV / Crossover' || evSize === 'Truck') p = Math.round(p * 1.15);
+        if (evSize === 'Van / Minivan') p = Math.round(p * 1.25);
+      }
+      return { id, idx, label: `Vehicle ${idx + 2}`, price: p, svcName: s.name };
+    });
+  }
+
+  function getExtraVehiclesTotal(fallbackSize) {
+    return getExtraVehiclesData(fallbackSize).reduce((sum, v) => sum + v.price, 0);
+  }
+
+  // ── MONTHLY PLANS ─────────────────────────────────────
+  function selectPlan(planName) {
+    document.getElementById('f-notes').value = `Interested in: ${planName}`;
+    document.getElementById('booking-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  // ── INTRO ─────────────────────────────────────────────
+  (function() {
+    const overlay = document.getElementById('intro-overlay');
+    // After all animations finish, wipe the overlay away
+    setTimeout(() => {
+      overlay.classList.add('done');
+      setTimeout(() => { overlay.style.display = 'none'; }, 1200);
+    }, 2800);
+  })();
+
+  // ── WATER EFFECT ──────────────────────────────────────
+  function splashWater(anchorEl) {
+    if (!anchorEl) return;
+    const rect = anchorEl.getBoundingClientRect();
+    const formRect = document.getElementById('order-summary').getBoundingClientRect();
+
+    const drops = 7;
+    for (let i = 0; i < drops; i++) {
+      const drop = document.createElement('div');
+      drop.className = 'water-drop';
+      const size = 6 + Math.random() * 8;
+      const x = Math.random() * 200 - 40;
+      const delay = i * 0.06;
+      drop.style.cssText = `
+        width:${size}px; height:${size * 1.3}px;
+        left:${Math.max(0, rect.left - formRect.left + x)}px;
+        top:${rect.top - formRect.top - 10}px;
+        --dur:${0.6 + Math.random() * 0.3}s;
+        --delay:${delay}s;
+      `;
+      document.getElementById('order-summary').appendChild(drop);
+      setTimeout(() => drop.remove(), (delay + 1) * 1000);
+
+      // ripple
+      const ripple = document.createElement('div');
+      ripple.className = 'water-ripple';
+      const rs = 10 + Math.random() * 10;
+      ripple.style.cssText = `
+        width:${rs}px; height:${rs}px;
+        left:${Math.max(0, rect.left - formRect.left + x + size/2 - rs/2)}px;
+        top:${rect.top - formRect.top + 4}px;
+        --dur:${0.5 + Math.random() * 0.2}s;
+        --delay:${delay + 0.15}s;
+      `;
+      document.getElementById('order-summary').appendChild(ripple);
+      setTimeout(() => ripple.remove(), (delay + 1) * 1000);
+    }
+  }
+
+  // ── BOLT WASH ANIMATION ───────────────────────────────
+  // Tiers: 10→1%, 100→5%, 1000→25% (5×5), 10000→100% (25×25 capped)
+  const CLICK_TIERS = [
+    { threshold: 10,     discount: 1,   label: '1% off unlocked'  },
+    { threshold: 100,    discount: 5,   label: '5% off unlocked'  },
+    { threshold: 1000,   discount: 10,  label: '10% off unlocked' },
+    { threshold: 100000, discount: 100, label: '100% off unlocked 😱' },
+  ];
+
+  function getCurrentTier(count) {
+    let tier = null;
+    for (const t of CLICK_TIERS) { if (count >= t.threshold) tier = t; }
+    return tier;
+  }
+  function getNextTier(count) {
+    for (const t of CLICK_TIERS) { if (count < t.threshold) return t; }
+    return null;
+  }
+
+  let boltBusy = false;
+  let boltCount = 0;
+  let lastTierDiscount = 0;
+
+  function washBolt() {
+    if (boltBusy) return;
+    boltBusy = true;
+    boltCount++;
+    const counter = document.getElementById('bolt-counter');
+    const tier = getCurrentTier(boltCount);
+    const next = getNextTier(boltCount);
+
+    if (tier) {
+      counter.textContent = `🐱 ${tier.discount}% off unlocked${next ? ` · ${next.threshold - boltCount} more for ${next.discount}%` : ' — MAX!'}`;
+      counter.style.color = '#c9a84c';
+    } else {
+      counter.textContent = next ? `${boltCount} / ${next.threshold} — ${next.threshold - boltCount} more for a secret discount` : '';
+      counter.style.color = '#555';
+    }
+
+    // Fire toast + confetti when crossing a new tier
+    if (tier && tier.discount !== lastTierDiscount) {
+      lastTierDiscount = tier.discount;
+      setTimeout(() => {
+        showToast(`🐱 ${tier.label}!`);
+        confettiBurst(window.innerWidth / 2, window.innerHeight / 2);
+        updateSummary();
+      }, 1100);
+    }
+
+    const bolt  = document.getElementById('bolt-char');
+    const van   = document.getElementById('van-anim');
+    const soap  = document.getElementById('soap-burst');
+
+    // Dirty the bolt
+    bolt.classList.remove('clean');
+    bolt.classList.add('dirty');
+
+    // Reset & fire van
+    van.classList.remove('go');
+    void van.offsetWidth; // reflow
+    van.classList.add('go');
+
+    // Mid-way: pop soap + clean bolt
+    setTimeout(() => {
+      soap.classList.remove('pop');
+      void soap.offsetWidth;
+      soap.classList.add('pop');
+      bolt.classList.remove('dirty');
+      bolt.classList.add('clean');
+    }, 900);
+
+    // Clean up after full animation
+    setTimeout(() => {
+      van.classList.remove('go');
+      soap.classList.remove('pop');
+      boltBusy = false;
+    }, 2200);
+  }
+
+  // ── VIEWS ─────────────────────────────────────────────
+  function showView(id) {
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    document.getElementById('view-' + id).classList.add('active');
+    window.scrollTo(0, 0);
+  }
+
+  // ── SUMMARY ───────────────────────────────────────────
+  function updateSummary() {
+    const svc  = document.getElementById('f-service').value;
+    const size = document.getElementById('f-size').value;
+    const s    = SERVICES.find(x => x.name === svc);
+    const wrap = document.getElementById('order-summary');
+
+    if (!s) { wrap.style.display = 'none'; return; }
+
+    let price = s.price;
+    let timeEst = '';
+    if (s.sizes) {
+      const match = s.sizes.find(sz => sz.label === size);
+      if (match) { price = match.price; timeEst = match.time; }
+    } else {
+      if (size === 'SUV / Crossover' || size === 'Truck') price = Math.round(price * 1.15);
+      if (size === 'Van / Minivan') price = Math.round(price * 1.25);
+    }
+
+    // Add-ons
+    let addOnTotal = 0;
+    let addonsHTML = '';
+    selectedAddOns.forEach(name => {
+      const ao = ADD_ONS.find(a => a.name === name);
+      if (ao) { addOnTotal += ao.price; addonsHTML += `<div class="order-row"><span>${ao.name}</span><span>+$${ao.price}</span></div>`; }
+    });
+
+    // Bundle discount: 2 add-ons = 10% off, 3+ = 15% off
+    let discount = 0;
+    let discountHTML = '';
+    if (selectedAddOns.size === 2) {
+      discount = Math.round(addOnTotal * 0.10);
+      discountHTML = `<div class="order-row" style="color:#2ecc71;"><span>Bundle Discount (10% off add-ons)</span><span>-$${discount}</span></div>`;
+    } else if (selectedAddOns.size >= 3) {
+      discount = Math.round(addOnTotal * 0.15);
+      discountHTML = `<div class="order-row" style="color:#2ecc71;"><span>Bundle Discount (15% off add-ons)</span><span>-$${discount}</span></div>`;
+    }
+
+    // Multi-vehicle
+    const evData = getExtraVehiclesData(size);
+    const extraTotal = evData.reduce((sum, v) => sum + v.price, 0);
+    const vehicleTotal = 1 + extraVehicles.length;
+    let multiDiscount = 0;
+    let multiHTML = '';
+    if (extraVehicles.length > 0) {
+      // Show vehicle 1 label
+      multiHTML = `<div class="order-row" style="color:var(--muted);font-size:0.78rem;"><span>Vehicle 1 · ${s.name}</span><span>$${price}</span></div>`;
+      // Show each extra vehicle
+      evData.forEach(v => {
+        multiHTML += `<div class="order-row" style="color:var(--muted);font-size:0.78rem;"><span>${v.label}${v.svcName ? ' · ' + v.svcName : ''}</span><span>${v.price > 0 ? '$' + v.price : '–'}</span></div>`;
+      });
+      const beforeDiscount = price + addOnTotal - discount + extraTotal;
+      if (vehicleTotal === 2) { multiDiscount = Math.round(beforeDiscount * 0.10); multiHTML += `<div class="order-row" style="color:#2ecc71;"><span>Multi-Vehicle Discount (10%)</span><span>-$${multiDiscount}</span></div>`; }
+      else if (vehicleTotal >= 3) { multiDiscount = Math.round(beforeDiscount * 0.15); multiHTML += `<div class="order-row" style="color:#2ecc71;"><span>Multi-Vehicle Discount (15%)</span><span>-$${multiDiscount}</span></div>`; }
+    }
+
+    const subtotal = price + addOnTotal - discount + extraTotal - multiDiscount;
+    const tier = getCurrentTier(boltCount);
+    let eggDiscount = 0;
+    let eggHTML = '';
+    if (tier) {
+      eggDiscount = Math.round(subtotal * (tier.discount / 100));
+      eggHTML = `<div class="order-row" style="color:var(--gold);"><span>🐱 Secret Discount (${tier.discount}%)</span><span>-$${eggDiscount}</span></div>`;
+    }
+
+    document.getElementById('sum-service').textContent      = s.name;
+    document.getElementById('sum-size').textContent         = size || 'Not selected';
+    document.getElementById('sum-time').textContent         = timeEst || '–';
+    document.getElementById('sum-addons-wrap').innerHTML    = addonsHTML + discountHTML;
+    document.getElementById('sum-multivehicle-wrap').innerHTML = multiHTML + eggHTML;
+    document.getElementById('sum-price').textContent        = `$${subtotal - eggDiscount}`;
+    wrap.style.display = 'block';
+
+    // Splash water when any discount is active
+    if (discount > 0 || multiDiscount > 0) {
+      setTimeout(() => splashWater(document.getElementById('sum-price')), 80);
+    }
+  }
+
+  // ── SUBMIT ────────────────────────────────────────────
+  function submitBooking(e) {
+    e.preventDefault();
+    const svc  = document.getElementById('f-service').value;
+    const size = document.getElementById('f-size').value;
+    const s    = SERVICES.find(x => x.name === svc);
+    let price  = s ? s.price : 0;
+    if (s && s.sizes) {
+      const match = s.sizes.find(sz => sz.label === size);
+      if (match) price = match.price;
+    } else {
+      if (size === 'SUV / Crossover' || size === 'Truck') price = Math.round(price * 1.15);
+      if (size === 'Van / Minivan') price = Math.round(price * 1.25);
+    }
+    const addOnsArr = [...selectedAddOns];
+    const addOnTotal = addOnsArr.reduce((sum, name) => {
+      const ao = ADD_ONS.find(a => a.name === name); return sum + (ao ? ao.price : 0);
+    }, 0);
+    let bundleDiscount = 0;
+    if (addOnsArr.length === 2) bundleDiscount = Math.round(addOnTotal * 0.10);
+    else if (addOnsArr.length >= 3) bundleDiscount = Math.round(addOnTotal * 0.15);
+    price += addOnTotal - bundleDiscount;
+
+    const booking = {
+      id:        Date.now(),
+      createdAt: new Date().toISOString(),
+      status:    'Pending',
+      firstName: document.getElementById('f-firstname').value.trim(),
+      lastName:  document.getElementById('f-lastname').value.trim(),
+      phone:     document.getElementById('f-phone').value.trim(),
+      email:     document.getElementById('f-email').value.trim(),
+      make:      document.getElementById('f-make').value.trim(),
+      model:     document.getElementById('f-model').value.trim(),
+      year:      document.getElementById('f-year').value,
+      size,
+      service:   svc,
+      addOns:    addOnsArr.join(', ') || 'None',
+      date:      document.getElementById('f-date').value,
+      time:      document.getElementById('f-time').value,
+      address:   document.getElementById('f-address').value.trim(),
+      notes:     document.getElementById('f-notes').value.trim(),
+      price,
+    };
+
+    bookings.unshift(booking);
+    saveBookings();
+    showView('success');
+  }
+
+  function resetForm() {
+    document.getElementById('booking-form').reset();
+    document.querySelectorAll('.service-card').forEach(c => c.classList.remove('selected'));
+    document.querySelectorAll('.addon-card').forEach(c => c.classList.remove('selected'));
+    selectedAddOns.clear();
+    extraVehicles = []; vehicleCount = 1;
+    document.getElementById('extra-vehicles').innerHTML = '';
+    document.getElementById('multi-discount-banner').style.display = 'none';
+    document.getElementById('order-summary').style.display = 'none';
+  }
+
+  // ── ADMIN ─────────────────────────────────────────────
+  function openAdmin() {
+    document.getElementById('admin-pw').value = '';
+    document.getElementById('login-err').style.display = 'none';
+    document.getElementById('login-modal').classList.remove('hidden');
+    setTimeout(() => document.getElementById('admin-pw').focus(), 100);
+  }
+
+  function closeModal() {
+    document.getElementById('login-modal').classList.add('hidden');
+  }
+
+  function checkLogin() {
+    if (document.getElementById('admin-pw').value === ADMIN_PASSWORD) {
+      closeModal();
+      loadAdmin();
+      showView('admin');
+    } else {
+      document.getElementById('login-err').style.display = 'block';
+      document.getElementById('admin-pw').value = '';
+    }
+  }
+
+  function loadAdmin() {
+    renderStats();
+    renderBookings();
+  }
+
+  function renderStats() {
+    const total     = bookings.length;
+    const pending   = bookings.filter(b => b.status === 'Pending').length;
+    const confirmed = bookings.filter(b => b.status === 'Confirmed').length;
+    const completed = bookings.filter(b => b.status === 'Completed').length;
+    const revenue   = bookings.filter(b => b.status !== 'Cancelled').reduce((s, b) => s + (b.price || 0), 0);
+
+    // Build 7-day sparkline data
+    const days = 7;
+    const dayRevs = Array(days).fill(0);
+    const now = new Date();
+    bookings.forEach(b => {
+      if (!b.createdAt || b.status === 'Cancelled') return;
+      const diff = Math.floor((now - new Date(b.createdAt)) / 86400000);
+      if (diff >= 0 && diff < days) dayRevs[days - 1 - diff] += (b.price || 0);
+    });
+    const maxRev = Math.max(...dayRevs, 1);
+    const sparkHTML = dayRevs.map((v, i) => {
+      const h = Math.round((v / maxRev) * 100);
+      const isToday = i === days - 1;
+      return `<div class="spark-bar${isToday ? ' spark-bar-today' : ''}" style="height:${Math.max(2, h)}%;" title="$${v}"></div>`;
+    }).join('');
+
+    document.getElementById('stats-row').innerHTML = `
+      <div class="stat-card">
+        <div class="stat-label">Total Bookings</div>
+        <div class="stat-val" data-count="${total}">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Pending</div>
+        <div class="stat-val" data-count="${pending}">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Completed</div>
+        <div class="stat-val" data-count="${completed}">0</div>
+      </div>
+      <div class="stat-card revenue-card">
+        <div class="stat-label">Est. Revenue (7d)</div>
+        <div class="stat-val" data-count="${revenue}" data-prefix="$">$0</div>
+        <div class="sparkline-wrap">${sparkHTML}</div>
+      </div>
+    `;
+
+    // Animate all counts up
+    document.querySelectorAll('.stat-val[data-count]').forEach(el => {
+      const target = parseInt(el.dataset.count);
+      const prefix = el.dataset.prefix || '';
+      animateCount(el, target, prefix);
+    });
+  }
+
+  function animateCount(el, target, prefix = '') {
+    if (target === 0) { el.textContent = prefix + '0'; return; }
+    const duration = 900;
+    const start = performance.now();
+    function step(now) {
+      const t = Math.min((now - start) / duration, 1);
+      const ease = 1 - Math.pow(1 - t, 3);
+      const val = Math.round(ease * target);
+      el.textContent = prefix + val.toLocaleString();
+      if (t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  let expandedRow = null;
+
+  function renderBookings() {
+    const tbody  = document.getElementById('bookings-tbody');
+    const empty  = document.getElementById('empty-state');
+    const query  = (document.getElementById('admin-search') || {}).value || '';
+    const q      = query.toLowerCase();
+
+    let list = currentFilter === 'all' ? bookings : bookings.filter(b => b.status === currentFilter);
+
+    if (q) {
+      list = list.filter(b => {
+        const hay = `${b.firstName} ${b.lastName} ${b.email} ${b.phone} ${b.service} ${b.make} ${b.model} ${b.size} ${b.address}`.toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    if (list.length === 0) {
+      tbody.innerHTML = '';
+      empty.style.display = 'block';
+      return;
+    }
+
+    empty.style.display = 'none';
+    tbody.innerHTML = list.map(b => {
+      const date  = b.date ? new Date(b.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '–';
+      const badge = { Pending: 'badge-pending', Confirmed: 'badge-confirmed', Completed: 'badge-completed', Cancelled: 'badge-cancelled' }[b.status] || 'badge-pending';
+      return `
+        <tr data-status="${b.status}" onclick="toggleExpand(${b.id}, this)">
+          <td><strong>${b.firstName} ${b.lastName}</strong><br/><span style="color:var(--muted);font-size:0.75rem">#${String(b.id).slice(-6)}</span></td>
+          <td>${b.phone}<br/><span style="color:var(--muted);font-size:0.75rem">${b.email}</span></td>
+          <td>${b.year || ''} ${b.make} ${b.model}<br/><span style="color:var(--muted);font-size:0.75rem">${b.size}</span></td>
+          <td><strong>${b.service}</strong><br/><span style="color:#888;font-size:0.8rem">$${b.price || '–'}</span></td>
+          <td>${date}<br/><span style="color:var(--muted);font-size:0.75rem">${b.time}</span></td>
+          <td style="max-width:150px;font-size:0.78rem;color:var(--muted);">${b.address}</td>
+          <td><span class="badge ${badge}">${b.status}</span></td>
+          <td>
+            <div class="action-btns" onclick="event.stopPropagation()">
+              ${b.status === 'Pending'   ? `<button class="btn btn-sm" style="background:rgba(52,152,219,0.12);color:var(--blue);border:1px solid rgba(52,152,219,0.4);" onclick="setStatus(${b.id},'Confirmed',event)">Confirm</button>` : ''}
+              ${b.status === 'Confirmed' ? `<button class="btn btn-sm" style="background:rgba(46,204,113,0.12);color:var(--green);border:1px solid rgba(46,204,113,0.4);" onclick="setStatus(${b.id},'Completed',event)">Complete</button>` : ''}
+              ${b.status !== 'Cancelled' && b.status !== 'Completed' ? `<button class="btn btn-sm" style="background:rgba(231,76,60,0.12);color:var(--red);border:1px solid rgba(231,76,60,0.4);" onclick="setStatus(${b.id},'Cancelled',event)">Cancel</button>` : ''}
+              <button class="btn btn-sm btn-ghost" onclick="deleteBooking(${b.id})">Del</button>
+            </div>
+          </td>
+        </tr>
+      `;
+    }).join('');
+  }
+
+  function toggleExpand(id, row) {
+    // Remove any existing expand row
+    const existing = document.querySelector('.booking-expand-row');
+    if (existing) {
+      const wasThisRow = existing.previousElementSibling === row;
+      existing.remove();
+      if (wasThisRow) return;
+    }
+    const b = bookings.find(x => x.id === id);
+    if (!b) return;
+    const detail = document.createElement('tr');
+    detail.className = 'booking-expand-row';
+    detail.innerHTML = `<td colspan="8">
+      <div class="booking-expand-inner">
+        <div><div class="ei-label">Add-Ons</div><div class="ei-val">${b.addOns || 'None'}</div></div>
+        <div><div class="ei-label">Address</div><div class="ei-val">${b.address || '–'}</div></div>
+        <div><div class="ei-label">Notes</div><div class="ei-val">${b.notes || 'None'}</div></div>
+        <div><div class="ei-label">Booked</div><div class="ei-val">${b.createdAt ? new Date(b.createdAt).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}) : '–'}</div></div>
+        <div><div class="ei-label">Price Paid</div><div class="ei-val" style="color:var(--gold);font-weight:700;">$${b.price || 0}</div></div>
+      </div>
+    </td>`;
+    row.after(detail);
+  }
+
+  function setStatus(id, status, event) {
+    const b = bookings.find(x => x.id === id);
+    if (!b) return;
+    b.status = status;
+    saveBookings();
+    loadAdmin();
+    showToast(`Marked as ${status}`);
+    if (status === 'Completed') {
+      const x = event ? event.clientX : window.innerWidth / 2;
+      const y = event ? event.clientY : window.innerHeight / 2;
+      confettiBurst(x, y);
+    }
+  }
+
+  function confettiBurst(x, y) {
+    const colors = ['#c9a84c','#2ecc71','#3498db','#f0f0f0','#e8c96a','#ffffff'];
+    for (let i = 0; i < 22; i++) {
+      const p = document.createElement('div');
+      p.className = 'confetti-p';
+      const angle = (i / 22) * 360;
+      const spread = 60 + Math.random() * 80;
+      const rad = (angle * Math.PI) / 180;
+      p.style.cssText = `
+        left:${x}px; top:${y}px;
+        background:${colors[i % colors.length]};
+        --dur:${0.6 + Math.random() * 0.5}s;
+        --delay:${Math.random() * 0.15}s;
+        transform-origin: center;
+      `;
+      // Give it a random direction via a short keyframe override
+      p.style.setProperty('--tx', `${Math.cos(rad) * spread}px`);
+      p.style.setProperty('--ty', `${Math.sin(rad) * spread}px`);
+      p.style.animation = `confettiFall ${0.6 + Math.random() * 0.5}s ease-out ${Math.random() * 0.1}s forwards`;
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 1200);
+    }
+  }
+
+  function deleteBooking(id) {
+    if (!confirm('Delete this booking?')) return;
+    bookings = bookings.filter(x => x.id !== id);
+    saveBookings();
+    loadAdmin();
+    showToast('Booking deleted');
+  }
+
+  function clearAllBookings() {
+    if (!confirm('Delete ALL bookings? This cannot be undone.')) return;
+    bookings = [];
+    saveBookings();
+    loadAdmin();
+  }
+
+  function filterBookings(filter, btn) {
+    currentFilter = filter;
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderBookings();
+  }
+
+  function exportCSV() {
+    if (!bookings.length) { showToast('No bookings to export', true); return; }
+    const headers = ['ID','Date','Time','First','Last','Phone','Email','Make','Model','Year','Size','Service','Price','Address','Status','Notes'];
+    const rows = bookings.map(b => [
+      b.id, b.date, b.time, b.firstName, b.lastName, b.phone, b.email,
+      b.make, b.model, b.year, b.size, b.service, b.price, `"${b.address}"`, b.status, `"${b.notes || ''}"`
+    ].join(','));
+    const csv = [headers.join(','), ...rows].join('\n');
+    const a = document.createElement('a');
+    a.href = 'data:text/csv;charset=utf-8,' + encodeURIComponent(csv);
+    a.download = `ClearCoatCulture-${new Date().toISOString().slice(0,10)}.csv`;
+    a.click();
+    showToast('CSV exported');
+  }
+
+  function saveBookings() {
+    localStorage.setItem('ccc_bookings', JSON.stringify(bookings));
+  }
+
+  function showToast(msg, isError = false) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.className = 'toast show' + (isError ? ' error' : '');
+    setTimeout(() => t.classList.remove('show'), 3000);
+  }
+
+  document.getElementById('login-modal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+</script>
+</body>
+</html>
